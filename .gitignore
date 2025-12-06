@@ -44,3 +44,5 @@
 
 # Ignore assets that are precompiled
 /public/assets
+
+/vendor/bundle
